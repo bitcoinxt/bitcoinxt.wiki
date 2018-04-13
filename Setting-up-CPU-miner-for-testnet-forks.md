@@ -25,3 +25,10 @@ Run:
 ```
 ./minerd --algo=sha256d --coinbase-addr=bitcoinaddress --url=http://localhost:18332 --userpass=rpcuser:rpcpassword
 ```
+
+## Mining using Docker
+If you prefer a docker image, wernight's cpuminer-multi also works.
+
+```
+docker run --rm wernight/cpuminer-multi cpuminer --url http://localhost:18332 --userpass rpcuser:rpcpassword --coinbase-addr=n4eEDYuBMtnsxErW4FTSiNaX6vzy3Ku342 --threads=1 --algo=sha256d
+```
