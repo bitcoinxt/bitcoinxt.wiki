@@ -1,7 +1,7 @@
 This is a quick guide to build latest master branch of Bitcoin XT on Debian 9. This is **latest unsable version**. For more details, including build customization, see our [build-unix](https://github.com/bitcoinxt/bitcoinxt/blob/master/doc/build-unix.md) document.
 
 # Install tools and libraries.
-`sudo apt-get install git ccache build-essential libtool autotools-dev autoconf pkg-config libssl-dev libcurl4-openssl-dev libevent-dev libboost-all-dev`
+`sudo apt-get install git ccache build-essential libtool autotools-dev autoconf pkg-config libssl-dev libcurl4-gnutls-dev libevent-dev libboost-all-dev`
 
 For QT build, also install:
 
