@@ -31,7 +31,7 @@ If the remote repo has renamed a file, a simple cherry pick may show the file as
 ```
 git cherry-pick <commit> -X rename-threshold=25% 
 ```
-### Cherry-pick a single commit
+### Cherry-pick a single file from commit
 `git show <commit> -- <file> | git apply -`
 
 If there is a conflict, the above will fail. You can then do
