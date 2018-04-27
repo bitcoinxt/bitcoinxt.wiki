@@ -1,7 +1,7 @@
 Collection advanced use of git when working on Bitcoin XT
 
 ## When rebasing chained PRs
-If you've built your PR's on top of other PR's, that later were merged, it may be more efficient to do do a _interactive rebase_. This allows you to remove the commits that are already merged into master. Otherwise, you'll may end up pointless merge conflict resolutions.
+If you've built your PR's on top of other PR's, that later were merged, it may be more efficient to do do a _interactive rebase_. This allows you to remove the commits that are already merged into master. Otherwise, you'll may end up doing pointless merge conflict resolutions.
 
 `rebase -i master`
 
