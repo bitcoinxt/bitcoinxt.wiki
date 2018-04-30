@@ -24,6 +24,14 @@ git log --all --full-history -- <path-to-file>
 
 [More tips for working with deleted files](https://stackoverflow.com/a/7203551/1745500)
 
+### Find a deleted line
+
+This will find when a line was introduced and/or removed in a file:
+```
+git log -S <what> <file>
+Example:
+git log -S "unsigned int nSigOps" src/txmempool.h
+```
 
 ### Picking from a renamed file
 If the remote repo has renamed a file, a simple cherry pick may show the file as `deleted by us`. Abort the cherry pick (`git cherry-pick --abort`) and try with a lower rename threshold:
