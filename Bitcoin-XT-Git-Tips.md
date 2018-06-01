@@ -53,7 +53,7 @@ Remember to commit with `--author` to keep attribution.
 
 `git log --no-merges source_branch...dest_branch my/firstpath my/secondpath`
 
-The branches need not be in the same repository, in which case only post-fork commits are shown.  Slightly more [here](https://stackoverflow.com/questions/19821749/git-cherry-pick-or-merge-specific-directory-from-another-branch).
+Only post-fork commits are shown and the branches need not be in the same repository. Slightly more [here](https://stackoverflow.com/questions/19821749/git-cherry-pick-or-merge-specific-directory-from-another-branch).
 
 
 ## Maintainers
