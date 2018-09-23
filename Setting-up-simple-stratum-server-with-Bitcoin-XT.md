@@ -58,3 +58,8 @@ If you're XT node is done syncing, you should now be able to start `ckpool`. CKP
 To mine with cgminer on your stratum server (you must replace IP):
 `cgminer -o stratum+tcp://10.0.0.1:3333 -u whatever -p whatever`
 
+# Renting hash from NiceHash
+
+The above configuration is fine if you have some old and slow mining equipment laying around. However, NiceHash will refuse the stratum server due to low difficulty.
+
+To mine with NiceHash, change `startdiff` to something much higher than 42. Setting `startdiff` to `100000` is known to work.
