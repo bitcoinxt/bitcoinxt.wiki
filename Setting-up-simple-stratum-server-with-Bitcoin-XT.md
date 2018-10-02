@@ -27,6 +27,7 @@ rpcport=20001
 prune=550
 rpcuser=xtuser
 rpcpassword=xtpassword
+blocksizevote=256
 ```
 
 Example `ckpool.conf` file:
@@ -41,7 +42,7 @@ Example `ckpool.conf` file:
         }
 ],
 "btcaddress" : "mhUsSEnftqBzUHZnJSpGs4zR9BpYsLUeu5",
-"btcsig" : "Bitcoin XT /BIP100/B64/EB32/",
+"btcsig" : "Bitcoin XT",
 "blockpoll" : 100,
 "nonce1length" : 4,
 "nonce2length" : 8,
