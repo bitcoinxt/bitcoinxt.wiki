@@ -67,3 +67,5 @@ Example:
 GIT_COMMITTER_NAME="John Doe" GIT_COMMITTER_EMAIL=john@example.org git commit --amend
 ```
 
+To see original committer string use: `git log --pretty=full`
+
